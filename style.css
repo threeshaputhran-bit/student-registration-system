@@ -1,0 +1,365 @@
+/* ===========================
+   General Styling
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===========================
+   Navigation Bar
+=========================== */
+
+header{
+    background:#0d6efd;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(to right,#74ebd5,#9face6);
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero img{
+    width:300px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#084298;
+}
+
+/* ===========================
+   Sections
+=========================== */
+
+section{
+    width:90%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+section h2{
+    color:#0d6efd;
+    margin-bottom:20px;
+}
+
+section p{
+    margin-bottom:15px;
+}
+
+/* ===========================
+   Images
+=========================== */
+
+img{
+    max-width:100%;
+}
+
+#gallery img{
+    width:250px;
+    margin:10px;
+    border-radius:12px;
+    transition:.4s;
+}
+
+#gallery img:hover{
+    transform:scale(1.08);
+}
+
+/* ===========================
+   Class & ID Selectors
+=========================== */
+
+.blueText{
+    color:blue;
+    font-weight:bold;
+}
+
+#greenText{
+    color:green;
+    font-weight:bold;
+}
+
+/* ===========================
+   Tables
+=========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    margin-bottom:30px;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+tr:hover{
+    background:#dfefff;
+}
+
+/* ===========================
+   Lists
+=========================== */
+
+ul,ol{
+    margin-left:40px;
+    margin-top:15px;
+    margin-bottom:25px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* ===========================
+   Iframe
+=========================== */
+
+iframe{
+    width:100%;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+/* ===========================
+   Forms
+=========================== */
+
+form{
+    margin-top:20px;
+}
+
+fieldset{
+    border:2px solid #0d6efd;
+    border-radius:10px;
+    padding:20px;
+}
+
+legend{
+    font-size:22px;
+    color:#0d6efd;
+    font-weight:bold;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+    margin-right:8px;
+}
+
+input[type="range"]{
+    width:100%;
+}
+
+input[type="color"]{
+    width:70px;
+    height:45px;
+    padding:0;
+}
+
+input[type="file"]{
+    border:none;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+button,
+input[type="submit"],
+input[type="reset"]{
+
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+    margin-right:10px;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+
+    background:#084298;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+    color:#0d6efd;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer a{
+
+    color:yellow;
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+        margin-top:15px;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    .hero h2{
+        font-size:30px;
+    }
+
+    section{
+        width:95%;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}

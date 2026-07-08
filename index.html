@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <nav>
+
+            <h1 class="logo">Student Registration</h1>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#forms">Forms</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <h2>Welcome to the Registration Page</h2>
+
+        <p>
+            This project demonstrates the implementation of basic HTML elements along with CSS styling. It has been created to practice and understand front-end web development concepts.
+        </p>
+
+        <img src="image.jpg" alt="Flower Image" width="300">
+
+        <br><br>
+
+        <a class="btn" href="#about">Learn More</a>
+
+    </section>
+
+
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <h2>About</h2>
+
+        <p>
+            Welcome to our Registration Portal! Our registration system is designed to provide users with a secure, simple, and efficient way to create an account and access the features available on our website. We believe that a smooth registration process is the first step toward delivering a great user experience.
+
+            By creating an account, users can securely log in, manage their personal information, update their profile, and access personalized services. The registration process is designed to be user-friendly, requiring only essential information while ensuring that all submitted data is handled with care and protected using secure authentication methods.
+
+            Our system validates user information during registration to maintain data accuracy and prevent duplicate or invalid entries. Once the registration is complete, users can sign in using their registered email address or username and password to enjoy uninterrupted access to the platform.
+
+            We value your privacy and are committed to keeping your personal information safe. User data is stored securely, and appropriate security measures are implemented to protect it from unauthorized access. We collect only the information necessary to provide our services and continuously work to improve the security and reliability of our system.
+
+            Whether you are registering for the first time or returning to access your account, our goal is to make the process quick, reliable, and hassle-free. Thank you for choosing our platform. We look forward to providing you with a secure and enjoyable experience as you explore all the features and services available.
+        </p>
+
+    </section>
+
+
+ 
+    <!-- Lists -->
+
+    <section>
+
+        <h2>Skills required</h2>
+
+        <ul>
+
+            <li>HTML</li>
+
+            <li>CSS</li>
+
+            <li>JavaScript</li>
+
+        </ul>
+
+        <ul type="circle">
+
+            <li>Python</li>
+
+            <li>Java</li>
+
+            <li>C++</li>
+
+        </ul>
+
+        <ul type="square">
+
+            <li>Agentic AI</li>
+
+            <li>LLM</li>
+
+            <li>Machine Learning</li>
+
+        </ul>
+
+
+    </section>
+
+
+    <!-- Google Map -->
+
+    <section id="contact">
+
+        <h2>Find Me</h2>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31054.565779693232!2d74.67705086647972!3d13.36142107184114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcbc1a3ff8b9bd%3A0x7c5dbd41c1abb9c2!2sMalpe%20Beach!5e0!3m2!1sen!2sin!4v1783317550536!5m2!1sen!2sin"
+            width="50%"
+            height="300"
+            style="border: 5px;;"
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+   
+<!-- Registration Form Section -->
+
+
+<section id="forms">
+
+    <h2>Student Registration Form</h2>
+
+    <form action="welcome.html">
+
+        <fieldset>
+
+            <legend>Student Registration</legend>
+
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="Enter First Name" required>
+            <br><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname" placeholder="Enter Last Name">
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter Email" required>
+            <br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter Password" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="9876543210">
+            <br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date">
+            <br><br>
+
+            <label>Github URL:</label><br>
+            <input type="url" placeholder="https://example.com">
+            <br><br>
+
+            <label>Search Course:</label><br>
+            <input type="search" placeholder="Search...">
+            <br><br>
+
+
+            <label>Skill Level:</label><br>
+            <input type="range" min="0" max="100">
+            <br><br>
+
+            <label>Upload Resume:</label><br>
+            <input type="file">
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender">
+            <label for="other">Other</label>
+
+            <br><br>
+
+            <label>Languages Known:</label><br>
+
+            <input type="checkbox"> HTML
+
+            <input type="checkbox"> CSS
+
+            <input type="checkbox"> JavaScript
+
+            <input type="checkbox"> Python
+
+            <br><br>
+
+            <label>Country:</label><br>
+
+            <select>
+
+                <optgroup label="Asia">
+
+                    <option>India</option>
+                    <option>Japan</option>
+                    <option>China</option>
+
+                </optgroup>
+
+                <optgroup label="Europe">
+
+                    <option>Germany</option>
+                    <option>France</option>
+
+                </optgroup>
+
+            </select>
+
+            <br><br>
+
+            <label>City:</label><br>
+
+            <input list="cities">
+
+            <datalist id="cities">
+
+                <option value="Bangalore">
+                <option value="Mysore">
+                <option value="Mangalore">
+                <option value="Udupi">
+                <option value="Mumbai">
+
+            </datalist>
+
+            <br><br>
+
+            <label>Address:</label><br>
+
+            <textarea rows="5" cols="50"
+                placeholder="Enter your Address"></textarea>
+
+            <br><br>
+
+            <output>
+                Registration Successful
+            </output>
+
+            <br><br>
+
+            <input type="reset" value="Reset Form">
+
+            <input type="submit" value="Register">
+
+        </fieldset>
+
+    </form>
+
+</section>
+
+
+<!-- Contact Section -->
+
+ <section>
+
+    <h2>Contact Information</h2>
+
+    <p>
+        📧 Email :
+        <a href="mailto:threeshaputhran05@gmail.com">
+            threeshaputhran05@gmail.com
+        </a>
+    </p>
+
+    <p>
+        🌐 Website :
+        <a href="https://www.youtube.com/" target="_blank">
+            Visit My Channel
+        </a>
+    </p>
+
+    <p>
+        📍 Location : Karnataka, India
+    </p>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer>
+
+    <hr>
+
+    <h3>Student Registration Form</h3>
+
+    <p>
+
+        Designed using HTML & CSS
+
+    </p>
+
+    <p>
+
+        © 2026 All Rights Reserved
+
+    </p>
+
+    <a href="#home">
+        Back to Top ↑
+    </a>
+
+</footer>
+
+</body>
+
+</html>
